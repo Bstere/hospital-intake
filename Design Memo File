@@ -1,0 +1,12 @@
+Design Memo – Hospital Intake System
+Bogdan Stere
+
+In this project, I built two separate systems using two different data structures. 
+
+The doctor reporting system was based on Resource #1 (Tree Traversal Techniques). From that resource, I learned how to use preorder, inorder, and postorder traversal methods. I used that to build the binary tree where each doctor can have a left and right report.
+
+ The tree made sense because it represents a hospital’s chain of command really well, starting with a main doctor at the top and others reporting below. I applied the preorder traversal when I wanted to start from the root (head doctor), inorder to get a left-to-right order, and postorder to process the bottom doctors before the top.
+
+For the emergency intake system, I followed Resource #2 (Priority Queues and Heap Behavior). That explained how min-heaps work and how they keep the smallest value at the top. I used that idea to make sure the patient with the lowest urgency number is always first in line. This is perfect for emergency rooms because the most urgent cases need to be handled first. I used heapify_up and heapify_down exactly as the resource explained to keep the queue ordered automatically.
+
+Finally, Resource #3 (Selecting the Right Tree Operation) helped me understand when to use a tree vs a heap. I used a tree for structure and a heap for priority. This made everything clear and efficient.
